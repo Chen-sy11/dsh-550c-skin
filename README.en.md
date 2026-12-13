@@ -23,6 +23,22 @@
 
 </div>
 
+> **Fork notice ([Chen-sy11](https://github.com/Chen-sy11))**
+>
+> This is a fork of [`yannicksong0106/dsh-550c-skin`](https://github.com/yannicksong0106/dsh-550c-skin) with one change on top:
+> **the effort detents are no longer hardcoded to four levels — they follow the levels each model publishes**
+> (`off/minimal/low/medium/high/xhigh/max` and subsets; the original four remain the fallback when the model catalog is unavailable).
+>
+> - Branch: [`feat/model-driven-detents`](https://github.com/Chen-sy11/dsh-550c-skin/tree/feat/model-driven-detents)
+> - Upstream PR: [#5](https://github.com/yannicksong0106/dsh-550c-skin/pull/5) · Issue: [#4](https://github.com/yannicksong0106/dsh-550c-skin/issues/4)
+> - Install from this fork:
+>
+>   ```bash
+>   npm i github:Chen-sy11/dsh-550c-skin#feat/model-driven-detents
+>   ```
+>
+> Once the PR lands upstream, install the upstream package instead.
+
 ---
 
 ## 🖼 Gallery

@@ -23,6 +23,22 @@
 
 </div>
 
+> **Fork 说明（[Chen-sy11](https://github.com/Chen-sy11)）**
+>
+> 这是 [`yannicksong0106/dsh-550c-skin`](https://github.com/yannicksong0106/dsh-550c-skin) 的 fork，相比上游多一处改动：
+> **推理档位不再写死成四档，改为跟随模型自己公布的等级**（`off/minimal/low/medium/high/xhigh/max` 的子集；
+> 拿不到模型目录时仍退回原来的四档）。
+>
+> - 分支：[`feat/model-driven-detents`](https://github.com/Chen-sy11/dsh-550c-skin/tree/feat/model-driven-detents)
+> - 上游 PR：[#5](https://github.com/yannicksong0106/dsh-550c-skin/pull/5) · 对应 issue：[#4](https://github.com/yannicksong0106/dsh-550c-skin/issues/4)
+> - 从这份 fork 安装：
+>
+>   ```bash
+>   npm i github:Chen-sy11/dsh-550c-skin#feat/model-driven-detents
+>   ```
+>
+> 上游合入后，直接装上游版本即可。
+
 ---
 
 ## 🖼 视觉预览
